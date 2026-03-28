@@ -215,6 +215,8 @@ template/*
 # Resume profile
 profile.yaml
 # Claude commands
+!.claude/
+.claude/*
 !.claude/commands/
 # LaTeX auxiliary files
 *.aux
