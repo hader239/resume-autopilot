@@ -214,7 +214,8 @@ template/*
 !template/.gitkeep
 # Resume profile
 profile.yaml
-
+# Claude commands
+!.claude/commands/
 # LaTeX auxiliary files
 *.aux
 *.log
